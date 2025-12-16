@@ -1,5 +1,8 @@
-1.
-Check if all numbers are divisible by 5. Cache the result in a variable.
+# ALAB 308.1.1 - Data Manipulation with JavaScript 
+
+https://github.com/jdobbs34/LAB-308.1.1 
+
+1. Check if all numbers are divisible by 5. Cache the result in a variable.
 2
 3
 4
